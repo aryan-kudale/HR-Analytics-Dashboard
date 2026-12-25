@@ -3,7 +3,7 @@
 An HR Analytics dashboard built as a college mini project to analyze employee attrition, demographics, and job satisfaction.
 
 ## Dashboard Preview
-![HR Analytics Dashboard](dashboard_preview.jpg)
+![HR Analytics Dashboard](dashboard_preview.jpg.jpeg)
 
 ## Key Metrics (KPIs)
 * **Total Employees:** 1,470
@@ -19,4 +19,4 @@ An HR Analytics dashboard built as a college mini project to analyze employee at
 
 ## Files Included
 * Source dataset (Excel/CSV)
-* `dashboard_preview.jpg` – Screenshot of the final dashboard
+* `dashboard_preview.jpg.jpeg` – Screenshot of the final dashboard
